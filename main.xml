@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rfc xmlns:xi="http://www.w3.org/2001/XInclude" 
      category="bcp" 
-     docName="draft-gerke-publication-process-reform-13" 
+     docName="draft-gerke-publication-process-reform-14" 
      ipr="trust200902" 
-     updates="6359, 7841"
+     updates="6359"
      xml:lang="en" 
      version="3"
+     submissionType="IETF"
      consensus="true">
 
 <?rfc compact="yes" subcompact="no" toccompact="yes"?>
@@ -13,7 +14,8 @@
 <front>
   <title abbrev="Publication Process Reform">Publication Process Reform to prevent misuse of AUTH48 or equivalent states</title>
   
-  <seriesInfo name="Internet-Draft" value="draft-gerke-publication-process-reform-13"/>
+  <seriesInfo name="Internet-Draft" value="draft-gerke-publication-process-reform-14"/>
+  <seriesInfo name="BCP" value="9" />
     
   <author fullname="Timo Gerke" initials="T." surname="Gerke" role="editor">
     <organization>Independent</organization>
@@ -26,7 +28,7 @@
     </address>
   </author>
 
-  <date year="2026" month="November" day="21" />
+  <date year="2026" month="November" day="29" />
   <workgroup>Individual Submission</workgroup>
   
   <abstract>
@@ -90,10 +92,10 @@ no further security considerations need to be made.</t>
 <name>References</name>
   <references anchor="normative-refs">
   <name>Normative References</name>
+    <xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.ietf-procon-2026bis.xml"/>
     <xi:include href="https://bib.ietf.org/public/rfc/bibxml9/reference.BCP.0014.xml" />
     <xi:include href="https://bib.ietf.org/public/rfc/bibxml/reference.RFC.6359.xml" /> 
     <xi:include href="https://bib.ietf.org/public/rfc/bibxml/reference.RFC.7841.xml" /> 
-    <xi:include href="https://bib.ietf.org/public/rfc/bibxml3/reference.I-D.ietf-procon-2026bis.xml"/>
   </references>
   <references anchor="informative-refs">
   <name>Informative References</name>

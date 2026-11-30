@@ -47,14 +47,14 @@
             </li>
         <li>
           <t><strong>Administrative Interlock</strong></t>
-	  <t>The system <bcp14>MUST</bcp14> programmatically disable and block the creation of any new Last Calls 
+      <t>The system <bcp14>MUST</bcp14> programmatically disable and block the creation of any new Last Calls 
      for all drafts under that Working Group's jurisdiction as long as at least one document in 
      that specific Working Group remains in an active escalation validation state following a 
      recorded process deficiency.</t>
         </li>
         <li>
           <t><strong>Automated Interlock Release</strong></t>
-	  <t>The system <bcp14>MUST</bcp14> automatically release the blockade specified in Section B.1.3(b) 
+      <t>The system <bcp14>MUST</bcp14> automatically release the blockade specified in Section B.1.3(b) 
      immediately upon the blocked document transitioning out of the deficiency state via a 
      recorded delta-revision reflecting verified community alignment.</t>
             </li>
@@ -68,22 +68,22 @@
       <ol type="a">
         <li>
           <t><strong>Metadata and Identity Masking</strong></t>
-	  <t>During states designated for neutral evaluation, the UI <bcp14>MUST</bcp14> 
-	  programmatically mask the identity and associated email headers of
+      <t>During states designated for neutral evaluation, the UI <bcp14>MUST</bcp14> 
+      programmatically mask the identity and associated email headers of
           the reviewer, removing the name field entirely from all public logs and 
           transaction views.</t>
         </li>
             <li>
           <t><strong>Access Rights Reinstatement</strong></t> 
-	  <t>Input and approval rights <bcp14>MUST</bcp14> be immediately reinstated to the responsible Working 
+      <t>Input and approval rights <bcp14>MUST</bcp14> be immediately reinstated to the responsible Working 
      Group Chair once the regular process transitions to either a validated process variance 
      path or an official consultation states as defined in <xref target="sect-4" />.</t>
         </li>
         <li>
           <t><strong>Automated Document Unfreeze</strong></t>
-	  <t>If an evaluation concludes with a return to the working group level, the Datatracker <bcp14>MUST</bcp14>
-	     immediately unfreeze the document object model upon transitioning into the consultation state to permit 
-	     all necessary technical revisions.</t>
+      <t>If an evaluation concludes with a return to the working group level, the Datatracker <bcp14>MUST</bcp14>
+         immediately unfreeze the document object model upon transitioning into the consultation state to permit 
+         all necessary technical revisions.</t>
             </li>
           </ol>
         </li> 

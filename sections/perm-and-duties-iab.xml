@@ -7,12 +7,11 @@
       deterministic, non-extendable procedural timer events.
     </t>
     <t>
-      Upon the filing of a formal appeal, the IAB Secretariat <bcp14>MUST</bcp14> enforce a strict, 
-      unalterable maximum three-week (21 days) response window for the targeted 
-      functional body to deliver its official response matrix. Any technical 
-      evidence submitted to the file <bcp14>MUST</bcp14> be categorized as integral background 
-      context material and <bcp14>MUST</bcp14> be unedited and fully disclosed to the public archive 
-      immediately upon the expiration of the 21-day evaluation window, ensuring a 
-      complete and unalterable audit trail.
+      When an appeal reaches the IAB, the board is expected to make its decision 
+      within 21 calendar days of receiving the appeal, including the IESG's response. 
+      If the IAB has not issued a decision within this 21-calendar-day period, 
+      the appeal MUST be treated as unresolved by the IETF process, and the appellant
+      MAY immediately escalate the appeal to the ISOC Board of Trustees in accordance 
+      with <xref target="I-D.ietf-procon-2026bis" />.
     </t>
 </section>

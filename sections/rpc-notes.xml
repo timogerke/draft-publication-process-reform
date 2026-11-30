@@ -3,11 +3,15 @@
   <t>The RPC is requested to:</t>    
   <ul>
     <li>
-      <t>sync the publication with RFC2026bis.</t>
+      sync the publication with RFC2026bis.
     </li>
     <li>
-      <t>replace the normative reference to RFC2026bis
-        with its assigned RFC number.</t>
+      replace the normative reference to RFC2026bis
+      with its assigned RFC number.
+    </li>
+    <li>
+      add the finally assigned RFC number of RFC 2026bis to the 
+      Updates header.
     </li>
   </ul>  
 </section>

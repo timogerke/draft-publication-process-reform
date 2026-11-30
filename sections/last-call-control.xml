@@ -6,7 +6,6 @@
          Last Call is active in this Working Group</t></li>
          <li><t>Initiate any new Last Calls within the Working 
          Group while any document in that Working Group 
-         remains in the <strong>IESG OK - Review done, WG action 
-         required</strong> state.</t></li>
+	 remains in the <strong>State 2 (WG Draft)</strong>.</t></li>
       </ul>
   </section>

@@ -17,7 +17,7 @@
     </dd>
     <dt><strong>Stage 2 - IESG process validation</strong></dt>
     <dd>
-      IESG process validation: The responsible Area Director MUST manually 
+      The responsible Area Director <bcp14>MUST</bcp14> manually 
       audit and validate the Working Group Chair's consensus determination 
       within State 4 (Area Consensus).
     </dd>
@@ -37,7 +37,7 @@
     </t>
   </blockquote>
   <t>
-   Upon entering the <strong>IESG OK - Document ready for publication</strong> state,
+   Upon entering state 6 as defined in <strong><xref target="sect-4" /></strong>,
    the global QA process is complete, and the document <bcp14>SHALL</bcp14>
    be transferred to the RFC Production Center for final editorial processing
    and publication.
